@@ -1,0 +1,4 @@
+interface:
+  display_name: "SOE Document Polisher"
+  short_description: "Polish Chinese SOE notices, reports, summaries, and briefings"
+  default_prompt: "Use $soe-doc-polisher to polish this Chinese SOE official material while preserving facts, numbers, and policy terms."
